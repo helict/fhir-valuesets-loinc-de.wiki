@@ -58,7 +58,7 @@ Quelle: [Deutsche Übersetzung und Validierung des „Patient Health Questionnai
 
 ### LOINC Answer List [LL359-1 (PHQ-9, PHQ.10)](https://loinc.org/LL359-1/)
 
-Quelle: TBD
+Quelle: [Deutsche Übersetzung und Validierung des „Patient Health Questionnaire (PHQ)“ durch B. Löwe, S. Zipfel und W. Herzog, Medizinische Universitätsklinik Heidelberg. (Englische Originalversion: Spitzer, Kroenke & Williams, 1999).](https://www.klinikum.uni-heidelberg.de/fileadmin/Psychosomatische_Klinik/pdf_Material/PHQ_Komplett_Fragebogen1.pdf)
 
 | LOINC Answer ID | LOINC Answer | Übersetzung | Kommentar |
 | :-- | :-- | :-- | :-- |
